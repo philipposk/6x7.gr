@@ -61,6 +61,19 @@ export const PROJECTS: Project[] = [
     caseStudy: "https://6x7.gr/case-studies/ops-akademi",
   },
   {
+    slug: "diaxysi",
+    name: "Diaxysi",
+    tagline:
+      "Turn the results of an EU-funded research project into press releases journalists can use, in Greek, English and more, with the EU funding notice built in. Send them to real newsrooms only after you confirm, run a public press room, and report the coverage for the EU.",
+    group: "headline",
+    status: "live",
+    // Right after OPS Akademi (0), before ChatFix (1).
+    rank: 0.5,
+    live: "https://diaxysi.6x7.gr",
+    glyph: "✉",
+    note: "Διάχυση = dissemination. Built for Horizon Europe projects and their Article 17 duties.",
+  },
+  {
     slug: "yfos",
     name: "Yfos",
     tagline:
