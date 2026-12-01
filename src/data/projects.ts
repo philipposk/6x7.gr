@@ -174,6 +174,16 @@ export const PROJECTS: Project[] = [
     glyph: "◷",
   },
   {
+    slug: "kvitto",
+    name: "Kvitto",
+    tagline:
+      "Snap a receipt, screenshot or PDF in any language. Kvitto sorts your spending, keeps a fun-money budget in your own currency and finds real cheaper offers for what you buy again.",
+    group: "productivity",
+    status: "live",
+    live: "https://kvitto.6x7.gr",
+    glyph: "▤",
+  },
+  {
     slug: "lifehub",
     name: "LifeHub",
     tagline:
