@@ -25,3 +25,7 @@ Check Apple's exact DNS instructions in the existing wizard and verify apex MX/T
 
 - [Apple: custom email domains](https://support.apple.com/en-us/102540)
 - [Apple: import existing mail separately](https://support.apple.com/en-us/102061)
+
+## 16 December follow-up
+
+After Simply saved a one-record SPF change from hard fail to soft fail, its three authoritative nameservers returned the new value and Apple advanced from pending to ready. Both provider includes and Apple's MX were retained. This sequence does not prove which Apple check had blocked activation. The address was active in Apple's domain panel. An independent Gmail test arrived in iCloud Junk; do not report inbox placement as passing. The custom address was not yet offered in web Mail's From menu, so outbound delivery and authentication were not verified. Do not cut over the other domain on the basis of this inbound-only result.
