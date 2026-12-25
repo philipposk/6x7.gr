@@ -554,6 +554,16 @@ export const PROJECTS: Project[] = [
 
   // Work in progress / external
   {
+    slug: "forme",
+    name: "Forme Studio",
+    tagline: "Try a haircut, compare makeup looks, or find your next nail design.",
+    group: "wip",
+    status: "wip",
+    rank: 0,
+    glyph: "ƒ",
+    comingSoon: true,
+  },
+  {
     slug: "bestflight",
     name: "BestFlight",
     tagline: "AI flight search that finds connecting routes other sites miss.",
