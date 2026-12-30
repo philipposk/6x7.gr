@@ -28,6 +28,8 @@ He is unusual because he covers the full product surface himself: research, desi
 ## Now
 
 - **OPS Akademi** — An AI masterclass for private investors, run with OPS Akademi. First class 24 Nov 2026 in Copenhagen. I'm preparing the course material and slides, organising the class day and the groups, and building the hands-on case demos in Deal Agent. https://opsakademi.dk · case study: https://6x7.gr/case-studies/ops-akademi
+- **Diaxysi** — Turn the results of an EU-funded research project into press releases journalists can use, in Greek, English and more, with the EU funding notice built in. Send them to real newsrooms only after you confirm, run a public press room, and report the coverage for the EU. https://diaxysi.6x7.gr
+- **Emily Nail Bar** — Website and booking system for a nail salon in Athens. Clients pick a service and a free time online, and try nail colours on their own hand with the phone camera. The salon runs its calendar from the same app. In Greek and English. https://emilynailbar.gr · https://github.com/philipposk/SalonApp
 - **ChatFix** — Upload a WhatsApp chat. ChatFix finds the real English mistakes you made, explains them in Brazilian Portuguese, and helps you practice them. https://chatfix.6x7.gr · https://github.com/philipposk/babi-english
 - **Journal Find** — Paste your abstract — get an enriched journal shortlist (Excel, PDF, CSV). https://journal-find.6x7.gr
 - **Daybook** — A shared book of the day's takings, expenses and profit — one person files the register, everyone sees it on their phone. https://daybook.6x7.gr
@@ -67,6 +69,7 @@ He is unusual because he covers the full product surface himself: research, desi
 
 ## Health & learning
 
+- **Snak** — Practise speaking 20 languages with an AI tutor — gentle corrections, a report after each session, and review drills from your own mistakes. https://snak.6x7.gr
 - **Greenpert** — Breeding simulator and grow companion — predict cross outcomes from two strains, browse a scored library, rank pairings for a goal, and keep favourites and notes. https://greenpert.6x7.gr · https://github.com/philipposk/greenpert
 - **Critical Thinking School** — Critical thinking, course-quality. https://school.6x7.gr · https://github.com/philipposk/School
 - **PsycScope** — Screen 32 well-known psychological disorders — self-report plus optional AI. Screening only, not diagnosis. https://psyc.6x7.gr · https://github.com/philipposk/psycscope
@@ -90,7 +93,6 @@ He is unusual because he covers the full product surface himself: research, desi
 - **ThatJob** — AI CV + cover letter, in five honest phases. https://thatjob.6x7.gr · https://github.com/philipposk/ThatJob
 - **Travel** — An AI that actually helps you go somewhere. https://travel.6x7.gr · https://github.com/philipposk/Travel
 - **PickaPic** — Rank, cluster, and caption your photo library. https://pickapic.6x7.gr
-- **SalonApp** — Booking, chat, finance — built for salon teams. https://github.com/philipposk/SalonApp
 - **SalonMarketplace** — Where clients find salons and salons find clients. https://github.com/philipposk/SalonMarketplace
 
 ## Libraries & infra other developers use

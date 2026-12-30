@@ -74,6 +74,19 @@ export const PROJECTS: Project[] = [
     note: "Διάχυση = dissemination. Built for Horizon Europe projects and their Article 17 duties.",
   },
   {
+    slug: "emily-nail-bar",
+    name: "Emily Nail Bar",
+    tagline:
+      "Website and booking system for a nail salon in Athens. Clients pick a service and a free time online, and try nail colours on their own hand with the phone camera. The salon runs its calendar from the same app. In Greek and English.",
+    group: "headline",
+    status: "live",
+    // Right after Diaxysi (0.5), before ChatFix (1).
+    rank: 0.7,
+    live: "https://emilynailbar.gr",
+    repo: "https://github.com/philipposk/SalonApp",
+    glyph: "❀",
+  },
+  {
     slug: "yfos",
     name: "Yfos",
     tagline:
@@ -591,15 +604,6 @@ export const PROJECTS: Project[] = [
     status: "wip",
     live: "https://pickapic.6x7.gr",
     glyph: "▧",
-  },
-  {
-    slug: "salonapp",
-    name: "SalonApp",
-    tagline: "Booking, chat, finance — built for salon teams.",
-    group: "wip",
-    status: "wip",
-    repo: "https://github.com/philipposk/SalonApp",
-    glyph: "▨",
   },
   {
     slug: "salon-marketplace",
